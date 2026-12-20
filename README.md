@@ -17,7 +17,7 @@ pursuing an MCA.
 
 - 🔭 Currently building a data integration platform for a government data programme
 - 🌱 Currently pursuing an MCA alongside client delivery work
-- 🤖 Building agentic AI systems with Claude Code: voice agents, background workers and local-first tools
+- 🤖 Building agentic AI systems: voice agents, background workers and local-first tools
 - 💬 Ask me about Informatica, Dataverse/Power Platform, or building data pipelines
 
 ---
@@ -40,7 +40,7 @@ pursuing an MCA.
 
 **AI engineering (personal projects)**
 
-- **Echo: a voice-first AI agent.** A real-time assistant that runs on my own machine and works from desktop and phone. Long-term memory carries across conversations. Answers come from live tools instead of guesses. A job system hands longer work to background Claude Code agents, with approval gates and live status on screen. React, Three.js/GLSL, a local Node bridge and an on-device neural voice. *(private)*
+- **Echo: a voice-first AI agent.** A real-time assistant that runs on my own machine and works from desktop and phone. Long-term memory carries across conversations. Answers come from live tools instead of guesses. A job system hands longer work to background AI agents, with approval gates and live status on screen. React, Three.js/GLSL, a local Node bridge and an on-device neural voice. *(private)*
 - [Scribe](https://github.com/jose-antony-02/Scribe): a local-first meeting agent. It records, transcribes with Whisper and turns the call into clear notes. No bot joins the meeting and nothing leaves the machine.
 - [Control Room](https://github.com/jose-antony-02/control-room): a zero-install Windows health dashboard that explains what the PC is doing in plain language.
 - [Echo Reminders](https://github.com/jose-antony-02/Echo-Reminders): a Windows reminder app that keeps nudging until the task is closed.
@@ -53,7 +53,7 @@ pursuing an MCA.
 
 - 🎙️ **Real-time voice agent, end to end:** built Echo's full loop of listening, reasoning, tool use and speech. It handles pauses and interruptions, and it filters out its own voice.
 - 🧠 **Persistent memory:** long-term facts, conversation diaries and crash recovery, so a broken conversation resumes where it stopped.
-- 🛠️ **Multi-agent job system:** a voice-controlled orchestrator that starts background Claude Code workers. It uses approval gates enforced in code, live status, mid-job questions, stop controls, and file-changing workers that pull the repo and ask before they push.
+- 🛠️ **Multi-agent job system:** a voice-controlled orchestrator that starts background AI worker agents. It uses approval gates enforced in code, live status, mid-job questions, stop controls, and file-changing workers that pull the repo and ask before they push.
 - ✅ **Grounded answers:** truth rules so the agent states only what its tools verified, and flags old news as old.
 - ⚡ **Latency and cost tuning:** the next sentence is generated while the first plays, and each turn loads less context.
 - 🌐 **Always-on deployment:** runs hidden at sign-in, restarts on crash, and is reachable from my phone over a private Tailscale network.
