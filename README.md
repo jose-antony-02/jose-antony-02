@@ -49,6 +49,18 @@ pursuing an MCA.
 
 ---
 
+## AI Engineering Milestones
+
+- 🎙️ **Real-time voice agent, end to end:** built Echo's full loop of listening, reasoning, tool use and speech. It handles pauses and interruptions, and it filters out its own voice.
+- 🧠 **Persistent memory:** long-term facts, conversation diaries and crash recovery, so a broken conversation resumes where it stopped.
+- 🛠️ **Multi-agent job system:** a voice-controlled orchestrator that starts background Claude Code workers. It uses approval gates enforced in code, live status, mid-job questions, stop controls, and file-changing workers that pull the repo and ask before they push.
+- ✅ **Grounded answers:** truth rules so the agent states only what its tools verified, and flags old news as old.
+- ⚡ **Latency and cost tuning:** the next sentence is generated while the first plays, and each turn loads less context.
+- 🌐 **Always-on deployment:** runs hidden at sign-in, restarts on crash, and is reachable from my phone over a private Tailscale network.
+- 🔒 **Local-first by design:** on-device neural voice and local memory, with nothing sent to third parties.
+
+---
+
 ## What I Work With
 
 **Data Integration**
