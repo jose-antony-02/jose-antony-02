@@ -17,6 +17,7 @@ pursuing an MCA.
 
 - 🔭 Currently building a data integration platform for a government data programme
 - 🌱 Currently pursuing an MCA alongside client delivery work
+- 🤖 Building AI tools with Claude Code: a voice assistant, meeting notes and PC helpers
 - 💬 Ask me about Informatica, Dataverse/Power Platform, or building data pipelines
 
 ---
@@ -37,9 +38,14 @@ pursuing an MCA.
 - Built custom row-level access control, enforced server-side by a Dataverse plugin
 - Multi-stage approval workflows with Power Automate, and handover documentation for the client team
 
-**Personal project**
+**Personal projects (built with Claude Code)**
 
-- [Echo Reminders](https://github.com/jose-antony-02/Echo-Reminders): a small Windows reminder app that keeps reminding you until the job is done
+- **Echo** (private): a voice assistant I talk to on my PC and phone. It listens and remembers past conversations. It helps me practise English, searches the web, and runs background jobs through Claude Code. React, Three.js and a local Node bridge, with a neural voice that runs on my own machine.
+- [Scribe](https://github.com/jose-antony-02/Scribe): a Windows meeting-notes agent. It records locally, transcribes with Whisper and writes clear notes. No bot joins the call.
+- [Control Room](https://github.com/jose-antony-02/control-room): shows what your Windows PC is doing in plain words, with no install.
+- [Echo Reminders](https://github.com/jose-antony-02/Echo-Reminders): a small Windows reminder app that keeps reminding you until the job is done.
+- [FocusGuard](https://github.com/jose-antony-02/FocusGuard): an Android app that blocks distracting apps during focus times.
+- [Notes](https://github.com/jose-antony-02/Notes): what I've learned while building real projects, written so I can explain it.
 
 ---
 
