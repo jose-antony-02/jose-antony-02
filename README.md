@@ -17,7 +17,7 @@ pursuing an MCA.
 
 - 🔭 Currently building a data integration platform for a government data programme
 - 🌱 Currently pursuing an MCA alongside client delivery work
-- 🤖 Building AI tools with Claude Code: a voice assistant, meeting notes and PC helpers
+- 🤖 Building agentic AI systems with Claude Code: voice agents, background workers and local-first tools
 - 💬 Ask me about Informatica, Dataverse/Power Platform, or building data pipelines
 
 ---
@@ -38,14 +38,14 @@ pursuing an MCA.
 - Built custom row-level access control, enforced server-side by a Dataverse plugin
 - Multi-stage approval workflows with Power Automate, and handover documentation for the client team
 
-**Personal projects (built with Claude Code)**
+**AI engineering (personal projects)**
 
-- **Echo** (private): a voice assistant I talk to on my PC and phone. It listens and remembers past conversations. It helps me practise English, searches the web, and runs background jobs through Claude Code. React, Three.js and a local Node bridge, with a neural voice that runs on my own machine.
-- [Scribe](https://github.com/jose-antony-02/Scribe): a Windows meeting-notes agent. It records locally, transcribes with Whisper and writes clear notes. No bot joins the call.
-- [Control Room](https://github.com/jose-antony-02/control-room): shows what your Windows PC is doing in plain words, with no install.
-- [Echo Reminders](https://github.com/jose-antony-02/Echo-Reminders): a small Windows reminder app that keeps reminding you until the job is done.
-- [FocusGuard](https://github.com/jose-antony-02/FocusGuard): an Android app that blocks distracting apps during focus times.
-- [Notes](https://github.com/jose-antony-02/Notes): what I've learned while building real projects, written so I can explain it.
+- **Echo: a voice-first AI agent.** A real-time assistant that runs on my own machine and works from desktop and phone. Long-term memory carries across conversations. Answers come from live tools instead of guesses. A job system hands longer work to background Claude Code agents, with approval gates and live status on screen. React, Three.js/GLSL, a local Node bridge and an on-device neural voice. *(private)*
+- [Scribe](https://github.com/jose-antony-02/Scribe): a local-first meeting agent. It records, transcribes with Whisper and turns the call into clear notes. No bot joins the meeting and nothing leaves the machine.
+- [Control Room](https://github.com/jose-antony-02/control-room): a zero-install Windows health dashboard that explains what the PC is doing in plain language.
+- [Echo Reminders](https://github.com/jose-antony-02/Echo-Reminders): a Windows reminder app that keeps nudging until the task is closed.
+- [FocusGuard](https://github.com/jose-antony-02/FocusGuard): an Android app that enforces focus time with Device Admin and Accessibility Service.
+- [Notes](https://github.com/jose-antony-02/Notes): engineering write-ups from real projects, written so I can explain every decision.
 
 ---
 
