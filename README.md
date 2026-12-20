@@ -2,7 +2,7 @@
 
 # Jose Antony
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Associate+Data+Management+Consultant;Data+Integration+%7C+MDM+%7C+Automation;Informatica+%7C+Azure+%7C+Power+Platform+%7C+Power+BI" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Building+Agentic+AI+Systems;Voice+Agents+%7C+Tool+Use+%7C+Memory+%7C+Orchestration;Data+Integration+%7C+MDM+%7C+Automation" alt="Typing SVG" />
 
 </div>
 
@@ -15,14 +15,37 @@ insurance, retail and government domains. Experience spanning data
 integration, master data management, workflow automation, and BI. Currently
 pursuing an MCA.
 
-- 🔭 Currently building a data integration platform for a government data programme
-- 🌱 Currently pursuing an MCA alongside client delivery work
-- 🤖 Building agentic AI systems: voice agents, background workers and local-first tools
-- 💬 Ask me about Informatica, Dataverse/Power Platform, or building data pipelines
+- 🤖 Building agentic AI systems: voice agents with long-term memory, tool use and background worker orchestration
+- 🔭 Building a data integration platform for a government data programme
+- 🌱 Pursuing an MCA alongside client delivery work
+- 💬 Ask me about AI agents, Informatica, Dataverse/Power Platform, or building data pipelines
 
 ---
 
-## Highlights
+## AI Engineering
+
+**What I've built**
+
+- 🎙️ **Real-time voice agent, end to end:** built Echo's full loop of listening, reasoning, tool use and speech. It handles pauses and interruptions, and it filters out its own voice.
+- 🧠 **Persistent memory:** long-term facts, conversation diaries and crash recovery, so a broken conversation resumes where it stopped.
+- 🛠️ **Multi-agent job system:** a voice-controlled orchestrator that starts background AI worker agents. It uses approval gates enforced in code, live status, mid-job questions, stop controls, and file-changing workers that pull the repo and ask before they push.
+- ✅ **Grounded answers:** truth rules so the agent states only what its tools verified, and flags old news as old.
+- ⚡ **Latency and cost tuning:** the next sentence is generated while the first plays, and each turn loads less context.
+- 🌐 **Always-on deployment:** runs hidden at sign-in, restarts on crash, and is reachable from my phone over a private Tailscale network.
+- 🔒 **Local-first by design:** on-device neural voice and local memory, with nothing sent to third parties.
+
+**Projects**
+
+- **Echo: a voice-first AI agent.** A real-time assistant that runs on my own machine and works from desktop and phone. Long-term memory carries across conversations. Answers come from live tools instead of guesses. A job system hands longer work to background AI agents, with approval gates and live status on screen. React, Three.js/GLSL, a local Node bridge and an on-device neural voice. *(private)*
+- [Scribe](https://github.com/jose-antony-02/Scribe): a local-first meeting agent. It records, transcribes with Whisper and turns the call into clear notes. No bot joins the meeting and nothing leaves the machine.
+- [Control Room](https://github.com/jose-antony-02/control-room): a zero-install Windows health dashboard that explains what the PC is doing in plain language.
+- [Echo Reminders](https://github.com/jose-antony-02/Echo-Reminders): a Windows reminder app that keeps nudging until the task is closed.
+- [FocusGuard](https://github.com/jose-antony-02/FocusGuard): an Android app that enforces focus time with Device Admin and Accessibility Service.
+- [Notes](https://github.com/jose-antony-02/Notes): engineering write-ups from real projects, written so I can explain every decision.
+
+---
+
+## Data & Platform Work
 
 **Data integration platform (current)**
 
@@ -38,30 +61,20 @@ pursuing an MCA.
 - Built custom row-level access control, enforced server-side by a Dataverse plugin
 - Multi-stage approval workflows with Power Automate, and handover documentation for the client team
 
-**AI engineering (personal projects)**
-
-- **Echo: a voice-first AI agent.** A real-time assistant that runs on my own machine and works from desktop and phone. Long-term memory carries across conversations. Answers come from live tools instead of guesses. A job system hands longer work to background AI agents, with approval gates and live status on screen. React, Three.js/GLSL, a local Node bridge and an on-device neural voice. *(private)*
-- [Scribe](https://github.com/jose-antony-02/Scribe): a local-first meeting agent. It records, transcribes with Whisper and turns the call into clear notes. No bot joins the meeting and nothing leaves the machine.
-- [Control Room](https://github.com/jose-antony-02/control-room): a zero-install Windows health dashboard that explains what the PC is doing in plain language.
-- [Echo Reminders](https://github.com/jose-antony-02/Echo-Reminders): a Windows reminder app that keeps nudging until the task is closed.
-- [FocusGuard](https://github.com/jose-antony-02/FocusGuard): an Android app that enforces focus time with Device Admin and Accessibility Service.
-- [Notes](https://github.com/jose-antony-02/Notes): engineering write-ups from real projects, written so I can explain every decision.
-
----
-
-## AI Engineering Milestones
-
-- 🎙️ **Real-time voice agent, end to end:** built Echo's full loop of listening, reasoning, tool use and speech. It handles pauses and interruptions, and it filters out its own voice.
-- 🧠 **Persistent memory:** long-term facts, conversation diaries and crash recovery, so a broken conversation resumes where it stopped.
-- 🛠️ **Multi-agent job system:** a voice-controlled orchestrator that starts background AI worker agents. It uses approval gates enforced in code, live status, mid-job questions, stop controls, and file-changing workers that pull the repo and ask before they push.
-- ✅ **Grounded answers:** truth rules so the agent states only what its tools verified, and flags old news as old.
-- ⚡ **Latency and cost tuning:** the next sentence is generated while the first plays, and each turn loads less context.
-- 🌐 **Always-on deployment:** runs hidden at sign-in, restarts on crash, and is reachable from my phone over a private Tailscale network.
-- 🔒 **Local-first by design:** on-device neural voice and local memory, with nothing sent to third parties.
-
 ---
 
 ## What I Work With
+
+**AI & Agents**
+
+![Agent Orchestration](https://img.shields.io/badge/Agent_Orchestration-8A2BE2?style=for-the-badge&logoColor=white)
+![Tool Use](https://img.shields.io/badge/LLM_Tool_Use-8A2BE2?style=for-the-badge&logoColor=white)
+![Memory](https://img.shields.io/badge/Long--term_Memory-8A2BE2?style=for-the-badge&logoColor=white)
+![Speech](https://img.shields.io/badge/Speech_%7C_Whisper_%7C_TTS-8A2BE2?style=for-the-badge&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 
 **Data Integration**
 
