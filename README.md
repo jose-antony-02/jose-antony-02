@@ -2,7 +2,7 @@
 
 # Jose Antony
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Data+Management+%26+Integration+Consultant;Cloud+Data+Platforms+%7C+MDM+%7C+Automation;Informatica+%7C+Azure+%7C+Power+Platform+%7C+Power+BI" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Associate+Data+Management+Consultant;Data+Integration+%7C+MDM+%7C+Automation;Informatica+%7C+Azure+%7C+Power+Platform+%7C+Power+BI" alt="Typing SVG" />
 
 </div>
 
@@ -10,14 +10,36 @@
 
 ## About
 
-2 years building data management and integration solutions across banking,
-insurance, and retail domains. Experience spanning cloud data integration,
-master data management, workflow automation, and BI. Currently pursuing an
-MCA.
+2+ years building data management and integration solutions across banking,
+insurance, retail and government domains. Experience spanning data
+integration, master data management, workflow automation, and BI. Currently
+pursuing an MCA.
 
-- 🔭 Currently working on Dataverse-based MDM and workflow automation solutions
+- 🔭 Currently building a data integration platform for a government data programme
 - 🌱 Currently pursuing an MCA alongside client delivery work
-- 💬 Ask me about Informatica Cloud, Dataverse/Power Platform, or Power BI
+- 💬 Ask me about Informatica, Dataverse/Power Platform, or building data pipelines
+
+---
+
+## Highlights
+
+**Data integration platform (current)**
+
+- Ingestion pipelines from REST APIs and databases into pre-bronze, bronze and silver layers on Hive / Iceberg
+- One metadata-driven pattern for every table: a control table drives the run settings
+- History kept in the silver layer (SCD Type 2), with data quality rules built as reusable checks
+- Orchestrated workflows with failure reports and a full audit trail
+
+**Master data management on Microsoft Dataverse**
+
+- Automated creation and validation of product master records through the Dataverse Web API, using Python
+- Designed a flexible product data model, so new attributes can be added per brand without schema changes
+- Built custom row-level access control, enforced server-side by a Dataverse plugin
+- Multi-stage approval workflows with Power Automate, and handover documentation for the client team
+
+**Personal project**
+
+- [Echo Reminders](https://github.com/jose-antony-02/Echo-Reminders): a small Windows reminder app that keeps reminding you until the job is done
 
 ---
 
@@ -31,12 +53,16 @@ MCA.
 ![CDGC](https://img.shields.io/badge/CDGC-CC2929?style=for-the-badge&logoColor=white)
 ![CAI](https://img.shields.io/badge/CAI-CC2929?style=for-the-badge&logoColor=white)
 ![MDM C360](https://img.shields.io/badge/MDM_C360-CC2929?style=for-the-badge&logoColor=white)
+![IDQ](https://img.shields.io/badge/Data_Engineering_%7C_IDQ-CC2929?style=for-the-badge&logoColor=white)
 
 **Cloud & Data**
 
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-1F6FEB?style=for-the-badge&logoColor=white)
+![Hive](https://img.shields.io/badge/Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black)
+![Iceberg](https://img.shields.io/badge/Iceberg-2C5BB4?style=for-the-badge&logoColor=white)
+![Spark](https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 
 **Low-code**
 
@@ -54,6 +80,14 @@ MCA.
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logoColor=white)
+
+**Tools**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
