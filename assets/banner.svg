@@ -13,8 +13,8 @@
 <path d="M700 125 L 760 125" stroke="#f5c542" stroke-width="2" stroke-opacity=".7"/>
 <polygon points="700,100 722,112 722,138 700,150 678,138 678,112" fill="url(#gold)"/>
 <polygon points="700,108 715,116 715,134 700,142 685,134 685,116" fill="none" stroke="#0b1022" stroke-opacity=".45" stroke-width="1.5"/>
-<text x="560" y="240" fill="#9aa6cf" font-size="11" letter-spacing="2">MANY RECORDS</text>
-<text x="670" y="240" fill="#f5c542" font-size="11" letter-spacing="2">ONE GOLDEN RECORD</text>
+<text x="520" y="240" fill="#9aa6cf" font-size="11" letter-spacing="2">MANY RECORDS</text>
+<text x="800" y="240" fill="#f5c542" font-size="11" letter-spacing="2" text-anchor="end">ONE GOLDEN RECORD</text>
 <text x="44" y="98" fill="#f1f5ff" font-size="50" font-weight="800" letter-spacing="-1">Jose Antony</text>
 <text x="46" y="136" fill="url(#ttl)" font-size="21" font-weight="700">Associate Data Management Consultant</text>
 <text x="46" y="170" fill="#9aa6cf" font-size="15">Data integration  ·  Master data management  ·  Automation</text>
