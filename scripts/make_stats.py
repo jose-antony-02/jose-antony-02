@@ -29,8 +29,9 @@ u = json.loads(raw)["data"]["user"]
 contrib = u["contributionsCollection"]["contributionCalendar"]["totalContributions"]
 prs = u["pullRequests"]["totalCount"]
 repos = u["repositories"]["totalCount"]
-# Notebook output inflates byte counts, and Power Query (M) is misdetected as Wolfram Language
-SKIP = {"Jupyter Notebook", "Wolfram Language"}
+# Programming languages only: markup and shell glue are skipped, notebook output inflates byte counts,
+# and Power Query (M) is misdetected as Wolfram Language
+SKIP = {"Jupyter Notebook", "Wolfram Language", "HTML", "CSS", "Batchfile"}
 langs = {}
 for r in u["repositories"]["nodes"]:
     for e in r["languages"]["edges"]:
@@ -55,7 +56,7 @@ for i, (label, val) in enumerate(tiles):
              f'<text x="{x+20}" y="74" fill="{MUTED}" font-size="12">{esc(label)}</text>')
 y0 = 104
 body += f'<rect x=".5" y="{y0+.5}" width="{W-1}" height="104" rx="14" fill="url(#g)" stroke="#8b5cf6" stroke-opacity=".4"/>'
-body += f'<text x="22" y="{y0+30}" fill="{TXT}" font-size="13" font-weight="800" letter-spacing="1.2">MOST USED LANGUAGES</text>'
+body += f'<text x="22" y="{y0+30}" fill="{TXT}" font-size="13" font-weight="800" letter-spacing="1.2">MOST USED PROGRAMMING LANGUAGES</text>'
 x, bar_w = 22, W - 44
 body += f'<clipPath id="c"><rect x="22" y="{y0+42}" width="{bar_w}" height="10" rx="5"/></clipPath><g clip-path="url(#c)">'
 for name, (size, color) in top:
