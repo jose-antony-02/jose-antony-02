@@ -1,0 +1,25 @@
+name: Refresh activity stats
+on:
+  schedule:
+    - cron: "17 3 * * 1"   # weekly, Monday 03:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Build assets/stats.svg from the GitHub API
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/make_stats.py assets/stats.svg
+      - name: Commit if the numbers changed
+        run: |
+          git config user.name "Jose Antony"
+          git config user.email "139784691+jose-antony-02@users.noreply.github.com"
+          git add assets/stats.svg
+          git diff --cached --quiet || (git commit -m "Refresh activity stats" && git push)
