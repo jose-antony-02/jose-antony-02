@@ -25,6 +25,7 @@ I build data integration and master data management solutions for banking, insur
 
 | Project | What it does |
 |---|---|
+| [**goldenmatch**](https://github.com/jose-antony-02/goldenmatch) | Customer record matching and golden-record merging for master data management. Measured against labelled data (97.8% precision, 96.8% recall), with a CI quality gate. |
 | [**Scribe**](https://github.com/jose-antony-02/Scribe) | A meeting-notes agent for Windows. Records locally, transcribes with Whisper and writes clear notes. No bot joins the call. |
 | [**Control Room**](https://github.com/jose-antony-02/control-room) | Shows what your Windows PC is doing in plain words, with no install. Health score, what's running and what starts with Windows. |
 | [**Echo Reminders**](https://github.com/jose-antony-02/Echo-Reminders) | A Windows reminder app that keeps reminding you until the job is done. |
