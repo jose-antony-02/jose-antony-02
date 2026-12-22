@@ -16,7 +16,7 @@ query = """query($login:String!){user(login:$login){
  contributionsCollection{contributionCalendar{totalContributions}}
  pullRequests(states:MERGED){totalCount}
  repositories(privacy:PUBLIC, ownerAffiliations:OWNER, isFork:false, first:100){totalCount
-  nodes{languages(first:8, orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}}}}"""
+  nodes{ci:object(expression:"HEAD:.github/workflows"){__typename} languages(first:8, orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}}}}"""
 token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
 if token:  # inside GitHub Actions
     req = urllib.request.Request("https://api.github.com/graphql", json.dumps({"query": query, "variables": {"login": LOGIN}}).encode(),
@@ -32,6 +32,7 @@ repos = u["repositories"]["totalCount"]
 # Programming languages only: markup and shell glue are skipped, notebook output inflates byte counts,
 # and Power Query (M) is misdetected as Wolfram Language
 SKIP = {"Jupyter Notebook", "Wolfram Language", "HTML", "CSS", "Batchfile"}
+ci_repos = sum(1 for r in u["repositories"]["nodes"] if r["ci"])
 langs = {}
 for r in u["repositories"]["nodes"]:
     for e in r["languages"]["edges"]:
@@ -45,7 +46,7 @@ other = total - sum(v[0] for _, v in top)
 
 W = 830
 tiles = [("Contributions, last 12 months", f"{contrib}"), ("Pull requests merged", f"{prs}"),
-         ("Public repositories", f"{repos}"), ("Languages used", f"{len(langs)}")]
+         ("Public repositories", f"{repos}"), ("Repos with automated CI", f"{ci_repos}")]
 tw_ = (W - 3 * 16) / 4
 body = f'<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{BG1}"/><stop offset="1" stop-color="{BG2}"/></linearGradient></defs>'
 for i, (label, val) in enumerate(tiles):
