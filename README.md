@@ -22,7 +22,7 @@ I build data integration, data engineering and master data management solutions 
 
 <table>
 <tr>
-<td width="50%"><img src="assets/work-migration.svg" alt="Data migration and modernisation on Informatica IDMC: legacy SSIS and PowerCenter pipelines moved to Cloud Data Integration, with parameterised mappings, taskflows, CDC and lineage tracked in CDGC." width="100%"></td>
+<td width="50%"><img src="assets/work-modernisation.svg" alt="Data migration and modernisation on Informatica IDMC: legacy SSIS and PowerCenter pipelines moved to Cloud Data Integration, with parameterised mappings, taskflows, CDC and lineage tracked in CDGC." width="100%"></td>
 <td width="50%"><img src="assets/work-platform.svg" alt="Layered data platform, current project: many source systems flow through pre-bronze, bronze and silver layers on Hive, with SCD Type 2 history and data quality rules in silver, all driven by a control table." width="100%"></td>
 </tr>
 <tr>
