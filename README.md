@@ -50,10 +50,6 @@ I build data integration, data engineering and master data management solutions 
 
 More: [FocusGuard](https://github.com/jose-antony-02/FocusGuard) (Android focus app) · a private voice assistant with long-term memory and background job orchestration.
 
-## GitHub activity
-
-<img src="assets/stats.svg" alt="GitHub activity: contributions in the last year, merged pull requests, public repositories and most used languages." width="100%">
-
 ## Skills and certifications
 
 <img src="assets/skills.svg" alt="Skills: Informatica IDMC (CDI, CDQ, CDGC, CAI, MDM SaaS, PowerCenter); Azure, Fabric, Databricks, Hive, Purview; Power Apps, Power Automate, Power Pages, Dataverse, Power BI; Python, SQL, JavaScript, TypeScript, PowerShell. Certifications: Informatica CDI, CDQ, CDGC and MDM C360 SaaS practitioner, Microsoft PL-300, and PL-900 in progress." width="100%">
