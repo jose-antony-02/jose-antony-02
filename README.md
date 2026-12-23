@@ -1,22 +1,35 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Jose Antony, Associate Data Management Consultant. Data integration, master data management, automation." width="100%">
+<img src="assets/banner.svg" alt="Jose Antony, Associate Data Management Consultant. Data integration, data engineering, automation." width="100%">
 
 <br>
 
-[LinkedIn](https://www.linkedin.com/in/jose-antony2/) &nbsp;·&nbsp; [Email](mailto:joseasmino23@gmail.com) &nbsp;·&nbsp; [Projects](#featured-projects) &nbsp;·&nbsp; [Skills](#skills-and-certifications)
+[LinkedIn](https://www.linkedin.com/in/jose-antony2/) &nbsp;·&nbsp; [Email](mailto:joseasmino23@gmail.com) &nbsp;·&nbsp; [Experience](#work-highlights) &nbsp;·&nbsp; [Projects](#featured-projects) &nbsp;·&nbsp; [Skills](#skills-and-certifications)
 
 </div>
 
 ## About
 
-I build data integration and master data management solutions for banking, insurance, retail and government clients. Day to day that means Informatica, Azure, the Power Platform and Power BI. I'm also pursuing an MCA, and I build automation and voice-driven tools on the side, each with tests and a measured result rather than a promise.
+I build data integration, data engineering and master data management solutions for banking, retail, tourism, automotive and government clients. Day to day that means Informatica IDMC, Azure and Microsoft Fabric, Databricks, the Power Platform and Power BI. I'm pursuing an MCA, and I keep learning by building automation and voice-driven tools end to end, each with tests and a measured result rather than a promise.
 
 ## Currently
 
-- Building a data integration platform for a government data programme
+- Building a layered data platform (source to bronze to silver, with SCD Type 2 history) for a government data programme
 - Working towards certifications in cloud AI and data engineering
 - Building automation and voice-driven tools end to end
+
+## Work highlights
+
+<table>
+<tr>
+<td width="50%"><img src="assets/work-migration.svg" alt="Data migration and modernisation on Informatica IDMC: legacy SSIS and PowerCenter pipelines moved to Cloud Data Integration, with parameterised mappings, taskflows, CDC and lineage tracked in CDGC." width="100%"></td>
+<td width="50%"><img src="assets/work-platform.svg" alt="Layered data platform, current project: many source systems flow through pre-bronze, bronze and silver layers on Hive, with SCD Type 2 history and data quality rules in silver, all driven by a control table." width="100%"></td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/work-mdm.svg" alt="Master data management on the Power Platform for a large retail client moving off costly on-prem tooling, using Power Apps, Dataverse, Power Pages, Power Automate approval flows, PCF controls and JavaScript web resources." width="100%"></td>
+<td width="50%"><img src="assets/work-bi.svg" alt="Power BI analytics for tourism, automotive and financial clients, with row-level security, DAX optimisation and incremental refresh, fed from Dataverse, SQL and cloud pipelines." width="100%"></td>
+</tr>
+</table>
 
 ## Featured projects
 
@@ -41,31 +54,6 @@ More: [FocusGuard](https://github.com/jose-antony-02/FocusGuard) (Android focus 
 
 <img src="assets/stats.svg" alt="GitHub activity: contributions in the last year, merged pull requests, public repositories and most used languages." width="100%">
 
-## Work highlights
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Data integration platform** *(current)*
-
-- Ingestion from REST APIs and databases into pre-bronze, bronze and silver layers on Hive / Iceberg
-- One metadata-driven pattern for every table, driven by a control table
-- SCD Type 2 history in silver, reusable data quality checks, and a full audit trail
-
-</td>
-<td width="50%" valign="top">
-
-**Master data management on Microsoft Dataverse**
-
-- Automated creation and validation of product master records through the Dataverse Web API, using Python
-- Flexible product data model, row-level access control enforced by a Dataverse plugin
-- Multi-stage approval workflows in Power Automate, with handover documentation
-
-</td>
-</tr>
-</table>
-
 ## Skills and certifications
 
-<img src="assets/skills.svg" alt="Skills: data integration with Informatica (CDI, CDQ, CDGC, CAI, MDM C360, IDQ). Cloud and data: Azure, Databricks, Microsoft Fabric, Hive, Iceberg, Spark. Low-code and BI: Power Apps, Power Automate, Dataverse, Power BI. Languages and tools: Python, SQL, JavaScript, TypeScript, C#, PowerShell, Node.js, Git, Docker, Linux. Certifications: Informatica CDI, CDQ, CDGC, CAI and MDM C360 practitioner, and Microsoft PL-300 Power BI Data Analyst." width="100%">
+<img src="assets/skills.svg" alt="Skills: Informatica IDMC (CDI, CDQ, CDGC, CAI, MDM SaaS, PowerCenter); Azure, Fabric, Databricks, Hive, Purview; Power Apps, Power Automate, Power Pages, Dataverse, Power BI; Python, SQL, JavaScript, TypeScript, PowerShell. Certifications: Informatica CDI, CDQ, CDGC and MDM C360 SaaS practitioner, Microsoft PL-300, and PL-900 in progress." width="100%">
