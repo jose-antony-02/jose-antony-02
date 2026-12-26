@@ -39,7 +39,7 @@ I build data integration, data engineering and master data management solutions 
 <td width="50%"><a href="https://github.com/jose-antony-02/dq-control"><img src="assets/card-dq-control.svg" alt="dq-control: data quality rules in a control table, with an audit trail and a rule set scored on injected defects." width="100%"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/jose-antony-02/Scribe"><img src="assets/card-scribe.svg" alt="Scribe: meeting notes for Windows. Records locally and transcribes with Whisper. No bot joins the call." width="100%"></a></td>
+<td width="50%"><a href="https://github.com/jose-antony-02/Kenbun"><img src="assets/card-kenbun.svg" alt="Kenbun: meeting notes for Windows. Records locally and transcribes with Whisper. No bot joins the call." width="100%"></a></td>
 <td width="50%"><a href="https://github.com/jose-antony-02/control-room"><img src="assets/card-control-room.svg" alt="Control Room: see what your Windows PC is doing in plain words. Health score, no install needed." width="100%"></a></td>
 </tr>
 <tr>
